@@ -28,13 +28,13 @@
   ],
   "main": "bin/server.js",
   "scripts": {
-    "start": "better-npm-run start-prod",
-    "build": "better-npm-run build",
+    "start": "node init && better-npm-run start-prod",
+    "build": "node init && better-npm-run build",
     "postinstall": "npm run build",
     "lint": "eslint -c .eslintrc src",
-    "start-dev": "better-npm-run start-dev",
+    "start-dev": "node init && better-npm-run start-dev",
     "watch-client": "better-npm-run watch-client",
-    "dev": "concurrently --kill-others \"npm run watch-client\" \"npm run start-dev\"",
+    "dev": "node init && concurrently --kill-others \"npm run watch-client\" \"npm run start-dev\"",
     "test": "jest"
   },
   "jest": {
@@ -105,7 +105,7 @@
     "react-router": "^2.5.2",
     "redux": "^3.5.2",
     "redux-logger": "^3.0.1",
-    "redux-saga": "^0.14.5",
+    "redux-saga": "^0.15.3",
     "scroll-behavior": "^0.8.2",
     "serialize-javascript": "^1.1.2",
     "serve-favicon": "^2.3.0",
